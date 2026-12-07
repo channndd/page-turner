@@ -26,8 +26,8 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourname/nnn_auto_read.git
-cd nnn_auto_read
+git clone https://github.com/channndd/page-turner.git
+cd page-turner
 ```
 
 ### 2. 配置 `config.py`
@@ -145,7 +145,7 @@ BOOK_READ_COUNTS = {
 ## 项目结构
 
 ```
-nnn_auto_read/
+page-turner/
 ├── main.py          # 主逻辑：字段拼接、模拟请求
 ├── config.py        # 配置：阅读次数、推送 Token、请求头/Cookie、书籍/章节
 ├── push.py          # 推送模块：多渠道 PushPlus / Telegram / WxPusher / Email
