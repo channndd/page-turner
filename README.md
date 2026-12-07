@@ -1,4 +1,4 @@
-# 微信读书自动阅读
+# Page Turner · 自动阅读
 
 本项目复制自 [wxread](https://github.com/findmover/wxread)。感谢分享！
 
